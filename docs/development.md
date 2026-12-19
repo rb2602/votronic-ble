@@ -118,7 +118,7 @@ Renovate, configured in `renovate.json`:
 The protocol comes from `components/votronic_ble` of
 [syssi/esphome-votronic](https://github.com/syssi/esphome-votronic).
 
-Last reviewed upstream commit: `7c10fa4d66cc016e7d487f5c997082c40bb435ea`
+Last reviewed upstream commit: `a114ac8e699db8d65693912928c634bc03b33f84`
 
 Renovate opens a pull request when upstream `main` moves. Review the linked
 comparison, then:
