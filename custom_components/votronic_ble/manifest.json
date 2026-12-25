@@ -19,6 +19,9 @@
     "@rb2602"
   ],
   "config_flow": true,
+  "connectivity": [
+    "bluetooth"
+  ],
   "dependencies": [
     "bluetooth_adapters"
   ],
